@@ -1,0 +1,35 @@
+# Tetikli Mekân – Genelleştirilmiş Yüzey Akışı ve Tehlike Analiz Araç Seti
+# Tüm parametreler çalışma alanından bağımsızdır.
+
+genel:
+  h3_cozunurluk: 10
+  crs_epsg: "auto"  # "auto" = alana uygun UTM dilimi otomatik seçilir (veya sayısal EPSG, örn. 32635)
+  varsayimlar_dosyasi: "varsayimlar.txt"
+
+hidroloji:
+  yagis_mm: 80.0
+  hidrolojik_toprak_grubu: "C"
+  yol_genislik_m: 7.0
+  ia_katsayisi: 0.2
+  dis_havza_cn_duyarlilik: [85, 90]
+  dem_tampon_m: 1000.0
+  cn_tablosu:  # Kaynak: USDA TR-55, Tablo 2-2a (C grubu; çift sayımsız)
+    cati_asfalt: 98
+    konut_avlusu: 86
+    park_yesil: 74
+    agaclik: 70
+    ciplak_bos: 86
+  toprak_grubu_fark:
+    A: -12
+    B: -6
+    C: 0
+    D: 4
+
+esik_egrisi:
+  p_min: 5.0
+  p_maks: 100.0
+  adim: 5.0
+
+gorsel:
+  dpi: 200
+  kaynak_notu: "Veri: OpenStreetMap (ODbL), Copernicus GLO-30 DEM | Tetikli Mekân"

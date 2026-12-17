@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+test_ikinci_alan/
+cikti/
+*.tif
+*.gpkg
+!ornek_veriler/
